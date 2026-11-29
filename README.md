@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.368 |
-| **Commit** | [`afec8ff`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/afec8ff30389de8a236233b8b4401a1fd9a43a76) |
-| **Commit date** | 2026-11-28 |
-| **Commit title** | ac/spm: interleave the GL2C muxsel instances on GFX11+ |
-| **Build date** | 20261128 |
+| **Commit** | [`1c3d883`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/1c3d88375e565ff02b63f9a2b94a340af45f0804) |
+| **Commit date** | 2026-11-29 |
+| **Commit title** | intel/executor: Fix autoswsb validation |
+| **Build date** | 20261129 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261128-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r4) |
+| **Release** | [v27.0.0-20261129](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,10 +129,10 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261129](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129) | 2026-11-29 | [`1c3d883`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/1c3d88375e565ff02b63f9a2b94a340af45f0804) | intel/executor: Fix autoswsb validation | Vulkan 1.4.368 |
 | [v27.0.0-20261128-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r4) | 2026-11-28 | [`afec8ff`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/afec8ff30389de8a236233b8b4401a1fd9a43a76) | ac/spm: interleave the GL2C muxsel instances on GFX11+ | Vulkan 1.4.368 |
 | [v27.0.0-20261128-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r3) | 2026-11-28 | [`5c5eae8`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5c5eae896aa88f31be8681518295f824a7cdddea) | nvk: Advertise R32_G32_B32 formats | Vulkan 1.4.368 |
 | [v27.0.0-20261128-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r2) | 2026-11-28 | [`f71656c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/f71656c6cd9d1a4fbf7ac840418785245b490107) | glx/apple: Work around SkyLight placing an OpenGL surface at the window bottom | Vulkan 1.4.368 |
-| [v27.0.0-20261128](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128) | 2026-11-28 | [`86cc732`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/86cc7324f655e06718cfefaf7582a467680d5ffb) | d3d12: fix predication flush hazard and buffer ref leaks in compute transforms | Vulkan 1.4.368 |
 <!-- RECENT_BUILDS_END -->
 
 ---

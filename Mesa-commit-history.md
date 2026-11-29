@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261129](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129) | 2026-11-29 | [`1c3d883`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/1c3d88375e565ff02b63f9a2b94a340af45f0804) | intel/executor: Fix autoswsb validation | Vulkan 1.4.368 |
 | [v27.0.0-20261128-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r4) | 2026-11-28 | [`afec8ff`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/afec8ff30389de8a236233b8b4401a1fd9a43a76) | ac/spm: interleave the GL2C muxsel instances on GFX11+ | Vulkan 1.4.368 |
 | [v27.0.0-20261128-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r3) | 2026-11-28 | [`5c5eae8`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5c5eae896aa88f31be8681518295f824a7cdddea) | nvk: Advertise R32_G32_B32 formats | Vulkan 1.4.368 |
 | [v27.0.0-20261128-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261128-r2) | 2026-11-28 | [`f71656c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/f71656c6cd9d1a4fbf7ac840418785245b490107) | glx/apple: Work around SkyLight placing an OpenGL surface at the window bottom | Vulkan 1.4.368 |
