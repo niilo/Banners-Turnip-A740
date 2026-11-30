@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261130-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261130-r2) | 2026-11-30 | [`92fc4ec`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/92fc4eca907b028d7b54c783d187bb4f2e73bf18) | ac/parse_ib: restore pre-GFX11 parsing of packets that differ from GFX11 | Vulkan 1.4.368 |
 | [v27.0.0-20261130](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261130) | 2026-11-29 | [`ea263ee`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/ea263eeb80f39b83dd6d8b91275f2dcd2ed54c2a) | llvmpipe: align format cache, vertex buffer, and context to cache line size | Vulkan 1.4.368 |
 | [v27.0.0-20261129-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129-r3) | 2026-11-29 | [`fe06c78`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/fe06c784531ec3c4eef39465c43953215a8bf769) | llvmpipe: don't read mesh primitive indices that were never written | Vulkan 1.4.368 |
 | [v27.0.0-20261129-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129-r2) | 2026-11-29 | [`6faf597`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6faf5977d56fb4d7b859a6047590e30b2573f811) | nvk: Fix alignment for GetDeviceBufferMemoryRequirements() | Vulkan 1.4.368 |
