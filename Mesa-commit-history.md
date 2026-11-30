@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261130](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261130) | 2026-11-29 | [`ea263ee`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/ea263eeb80f39b83dd6d8b91275f2dcd2ed54c2a) | llvmpipe: align format cache, vertex buffer, and context to cache line size | Vulkan 1.4.368 |
 | [v27.0.0-20261129-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129-r3) | 2026-11-29 | [`fe06c78`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/fe06c784531ec3c4eef39465c43953215a8bf769) | llvmpipe: don't read mesh primitive indices that were never written | Vulkan 1.4.368 |
 | [v27.0.0-20261129-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129-r2) | 2026-11-29 | [`6faf597`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6faf5977d56fb4d7b859a6047590e30b2573f811) | nvk: Fix alignment for GetDeviceBufferMemoryRequirements() | Vulkan 1.4.368 |
 | [v27.0.0-20261129](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129) | 2026-11-29 | [`1c3d883`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/1c3d88375e565ff02b63f9a2b94a340af45f0804) | intel/executor: Fix autoswsb validation | Vulkan 1.4.368 |
