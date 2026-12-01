@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.368 |
-| **Commit** | [`92fc4ec`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/92fc4eca907b028d7b54c783d187bb4f2e73bf18) |
-| **Commit date** | 2026-11-30 |
-| **Commit title** | ac/parse_ib: restore pre-GFX11 parsing of packets that differ from GFX11 |
-| **Build date** | 20261130 |
+| **Commit** | [`88f3ced`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/88f3ced5daeaf18a229ef1cfdfa8bc973253c588) |
+| **Commit date** | 2026-12-01 |
+| **Commit title** | microsoft/compiler: Handle OOM in dxil_container_add_io_signature() |
+| **Build date** | 20261201 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261130-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261130-r2) |
+| **Release** | [v27.0.0-20261201](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261201) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,9 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261201](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261201) | 2026-12-01 | [`88f3ced`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/88f3ced5daeaf18a229ef1cfdfa8bc973253c588) | microsoft/compiler: Handle OOM in dxil_container_add_io_signature() | Vulkan 1.4.368 |
 | [v27.0.0-20261130-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261130-r2) | 2026-11-30 | [`92fc4ec`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/92fc4eca907b028d7b54c783d187bb4f2e73bf18) | ac/parse_ib: restore pre-GFX11 parsing of packets that differ from GFX11 | Vulkan 1.4.368 |
-| [v27.0.0-20261130](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261130) | 2026-11-30 | [`ea263ee`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/ea263eeb80f39b83dd6d8b91275f2dcd2ed54c2a) | llvmpipe: align format cache, vertex buffer, and context to cache line size | Vulkan 1.4.368 |
-| [v27.0.0-20261129-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261129-r3) | 2026-11-29 | [`fe06c78`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/fe06c784531ec3c4eef39465c43953215a8bf769) | llvmpipe: don't read mesh primitive indices that were never written | Vulkan 1.4.368 |
 <!-- RECENT_BUILDS_END -->
 
 ---
