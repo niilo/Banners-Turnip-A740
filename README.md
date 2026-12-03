@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.368 |
-| **Commit** | [`bfa1375`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/bfa1375f9dc200056209d7e2e4d1d1b892c69d02) |
+| **Commit** | [`c8f1ce1`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c8f1ce1437942d6808ff074cb0faea89efd1ed0a) |
 | **Commit date** | 2026-12-02 |
-| **Commit title** | gallivm: optimize float rounding to float operation on loongarch |
-| **Build date** | 20261202 |
-| **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261202](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261202) |
+| **Commit title** | Reapply "radv: remove a very old way to import RadeonSI images" |
+| **Build date** | 20261203 |
+| **Downloads** | X11 / AdrenoTools: 1 ZIP · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
+| **Release** | [v27.0.0-20261203](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,7 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
-| [v27.0.0-20261202](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261202) | 2026-12-02 | [`bfa1375`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/bfa1375f9dc200056209d7e2e4d1d1b892c69d02) | gallivm: optimize float rounding to float operation on loongarch | Vulkan 1.4.368 |
-| [v27.0.0-20261201](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261201) | 2026-12-01 | [`88f3ced`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/88f3ced5daeaf18a229ef1cfdfa8bc973253c588) | microsoft/compiler: Handle OOM in dxil_container_add_io_signature() | Vulkan 1.4.368 |
+| [v27.0.0-20261203](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203) | 2026-12-03 | [`c8f1ce1`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c8f1ce1437942d6808ff074cb0faea89efd1ed0a) | Reapply "radv: remove a very old way to import RadeonSI images" | Vulkan 1.4.368 |
 <!-- RECENT_BUILDS_END -->
 
 ---
