@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261204](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204) | 2026-12-04 | [`7344d40`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7344d40304715adea3a888f668eb2e059bb77d1d) | ac/llvm,radeonsi,radv: only request LLVM disassembly when it's printed | Vulkan 1.4.368 |
 | [v27.0.0-20261203-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203-r2) | 2026-12-03 | [`c603275`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6032750c902c6b23806aa22c7f262f0c8183181) | ir3/a7xx: Add and handle QCTDD11168486_ep_ldc_k_sync quirk | Vulkan 1.4.368 |
 | [v27.0.0-20261203](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203) | 2026-12-02 | [`c8f1ce1`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c8f1ce1437942d6808ff074cb0faea89efd1ed0a) | Reapply "radv: remove a very old way to import RadeonSI images" | Vulkan 1.4.368 |
 | [v27.0.0-20261202](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261202) | 2026-12-02 | [`bfa1375`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/bfa1375f9dc200056209d7e2e4d1d1b892c69d02) | gallivm: optimize float rounding to float operation on loongarch | Vulkan 1.4.368 |

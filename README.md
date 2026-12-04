@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.368 |
-| **Commit** | [`c603275`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6032750c902c6b23806aa22c7f262f0c8183181) |
-| **Commit date** | 2026-12-03 |
-| **Commit title** | ir3/a7xx: Add and handle QCTDD11168486_ep_ldc_k_sync quirk |
-| **Build date** | 20261203 |
+| **Commit** | [`7344d40`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7344d40304715adea3a888f668eb2e059bb77d1d) |
+| **Commit date** | 2026-12-04 |
+| **Commit title** | ac/llvm,radeonsi,radv: only request LLVM disassembly when it's printed |
+| **Build date** | 20261204 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261203-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203-r2) |
+| **Release** | [v27.0.0-20261204](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261204](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204) | 2026-12-04 | [`7344d40`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7344d40304715adea3a888f668eb2e059bb77d1d) | ac/llvm,radeonsi,radv: only request LLVM disassembly when it's printed | Vulkan 1.4.368 |
 | [v27.0.0-20261203-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203-r2) | 2026-12-03 | [`c603275`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6032750c902c6b23806aa22c7f262f0c8183181) | ir3/a7xx: Add and handle QCTDD11168486_ep_ldc_k_sync quirk | Vulkan 1.4.368 |
-| [v27.0.0-20261203](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203) | 2026-12-03 | [`c8f1ce1`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c8f1ce1437942d6808ff074cb0faea89efd1ed0a) | Reapply "radv: remove a very old way to import RadeonSI images" | Vulkan 1.4.368 |
 <!-- RECENT_BUILDS_END -->
 
 ---
