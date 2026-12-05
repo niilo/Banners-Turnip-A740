@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.368 |
-| **Commit** | [`f3ffa75`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/f3ffa75cea26f2ce421df77ba1be1dc5b1d58103) |
-| **Commit date** | 2026-12-04 |
-| **Commit title** | d3d12: Copy large frontbuffer readbacks in parallel |
-| **Build date** | 20261204 |
+| **Commit** | [`14a8017`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14a8017aafb87f471b43274912ca75947c04c6a1) |
+| **Commit date** | 2026-12-05 |
+| **Commit title** | anv: calculate TRVADataValue based on va.trtt.addr |
+| **Build date** | 20261205 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261204-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204-r2) |
+| **Release** | [v27.0.0-20261205](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,9 +129,9 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261205](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205) | 2026-12-05 | [`14a8017`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14a8017aafb87f471b43274912ca75947c04c6a1) | anv: calculate TRVADataValue based on va.trtt.addr | Vulkan 1.4.368 |
 | [v27.0.0-20261204-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204-r2) | 2026-12-04 | [`f3ffa75`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/f3ffa75cea26f2ce421df77ba1be1dc5b1d58103) | d3d12: Copy large frontbuffer readbacks in parallel | Vulkan 1.4.368 |
 | [v27.0.0-20261204](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204) | 2026-12-04 | [`7344d40`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7344d40304715adea3a888f668eb2e059bb77d1d) | ac/llvm,radeonsi,radv: only request LLVM disassembly when it's printed | Vulkan 1.4.368 |
-| [v27.0.0-20261203-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261203-r2) | 2026-12-03 | [`c603275`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6032750c902c6b23806aa22c7f262f0c8183181) | ir3/a7xx: Add and handle QCTDD11168486_ep_ldc_k_sync quirk | Vulkan 1.4.368 |
 <!-- RECENT_BUILDS_END -->
 
 ---
