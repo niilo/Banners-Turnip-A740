@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.368 |
-| **Commit** | [`14a8017`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14a8017aafb87f471b43274912ca75947c04c6a1) |
+| **Commit** | [`7841ff3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7841ff3a9db769ae3f6206fcd1884c315b6cc700) |
 | **Commit date** | 2026-12-05 |
-| **Commit title** | anv: calculate TRVADataValue based on va.trtt.addr |
+| **Commit title** | jay: Make SWAP lowering friendly to Xe3P restrictions |
 | **Build date** | 20261205 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261205](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205) |
+| **Release** | [v27.0.0-20261205-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205-r2) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,9 +129,9 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261205-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205-r2) | 2026-12-05 | [`7841ff3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7841ff3a9db769ae3f6206fcd1884c315b6cc700) | jay: Make SWAP lowering friendly to Xe3P restrictions | Vulkan 1.4.368 |
 | [v27.0.0-20261205](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205) | 2026-12-05 | [`14a8017`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14a8017aafb87f471b43274912ca75947c04c6a1) | anv: calculate TRVADataValue based on va.trtt.addr | Vulkan 1.4.368 |
 | [v27.0.0-20261204-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204-r2) | 2026-12-04 | [`f3ffa75`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/f3ffa75cea26f2ce421df77ba1be1dc5b1d58103) | d3d12: Copy large frontbuffer readbacks in parallel | Vulkan 1.4.368 |
-| [v27.0.0-20261204](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261204) | 2026-12-04 | [`7344d40`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7344d40304715adea3a888f668eb2e059bb77d1d) | ac/llvm,radeonsi,radv: only request LLVM disassembly when it's printed | Vulkan 1.4.368 |
 <!-- RECENT_BUILDS_END -->
 
 ---
