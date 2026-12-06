@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261206](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261206) | 2026-12-06 | [`6be233c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6be233ccd4e4d24ffa8db6530c67729d2027a21c) | d3d12: Enable indirect temp addressing | Vulkan 1.4.368 |
 | [v27.0.0-20261205-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205-r3) | 2026-12-05 | [`aef7195`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/aef7195d4f0eb45087c1d3c2baa596595efe6d96) | nv50/ci: update nv96 results | Vulkan 1.4.368 |
 | [v27.0.0-20261205-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205-r2) | 2026-12-05 | [`7841ff3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7841ff3a9db769ae3f6206fcd1884c315b6cc700) | jay: Make SWAP lowering friendly to Xe3P restrictions | Vulkan 1.4.368 |
 | [v27.0.0-20261205](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261205) | 2026-12-05 | [`14a8017`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14a8017aafb87f471b43274912ca75947c04c6a1) | anv: calculate TRVADataValue based on va.trtt.addr | Vulkan 1.4.368 |
