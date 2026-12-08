@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261208-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261208-r2) | 2026-12-08 | [`54efd7c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/54efd7c95d3cb2ca32e0b60fbbe86e8782c110f8) | radv/nir/opt_tid_function: fix def_used tracking for shuffle_lohi_to_xor optimization | Vulkan 1.4.370 |
 | [v27.0.0-20261208](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261208) | 2026-12-07 | [`dba445e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/dba445e0f6bb2e3c8b271dbe20f0bb782d1b920c) | nir/algebraic: Optimize some odd patterns in parallel-rdp | Vulkan 1.4.370 |
 | [v27.0.0-20261207-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261207-r2) | 2026-12-07 | [`53798a9`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/53798a97b099f398ba8c00b883337694a7533d12) | android: build libgpudataproducer when requested | Vulkan 1.4.368 |
 | [v27.0.0-20261207](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261207) | 2026-12-06 | [`5c23a0a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5c23a0adeddf2638eb8359271d6d881b8f695659) | panfrost/kraid: Use MKVEC.v2i16 for two half-register copies | Vulkan 1.4.368 |
