@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261209-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261209-r2) | 2026-12-09 | [`d5dd8dc`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d5dd8dc0f2a15bb775ad7da4ac99b0422d91470c) | jay: use 16-bit local IDs | Vulkan 1.4.370 |
 | [v27.0.0-20261209](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261209) | 2026-12-09 | [`65315b5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/65315b54f0d58875e756846ba6a3fca8816b77b0) | gallivm: sign-extend 1-bit mesh outputs before storing | Vulkan 1.4.370 |
 | [v27.0.0-20261208-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261208-r3) | 2026-12-08 | [`9c1cb21`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/9c1cb2150410b3ed55d64dba671878e708443b3d) | radv: Batch memory updates | Vulkan 1.4.370 |
 | [v27.0.0-20261208-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261208-r2) | 2026-12-08 | [`54efd7c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/54efd7c95d3cb2ca32e0b60fbbe86e8782c110f8) | radv/nir/opt_tid_function: fix def_used tracking for shuffle_lohi_to_xor optimization | Vulkan 1.4.370 |
