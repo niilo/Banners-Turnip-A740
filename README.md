@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`d5dd8dc`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d5dd8dc0f2a15bb775ad7da4ac99b0422d91470c) |
-| **Commit date** | 2026-12-09 |
-| **Commit title** | jay: use 16-bit local IDs |
-| **Build date** | 20261209 |
+| **Commit** | [`5a5eaab`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5a5eaab97675b5e0021d17e27688a64235c6febb) |
+| **Commit date** | 2026-12-10 |
+| **Commit title** | v3dv: fix fd handling when ending a performance query |
+| **Build date** | 20261210 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261209-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261209-r2) |
+| **Release** | [v27.0.0-20261210](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261210) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261210](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261210) | 2026-12-10 | [`5a5eaab`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5a5eaab97675b5e0021d17e27688a64235c6febb) | v3dv: fix fd handling when ending a performance query | Vulkan 1.4.370 |
 | [v27.0.0-20261209-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261209-r2) | 2026-12-09 | [`d5dd8dc`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d5dd8dc0f2a15bb775ad7da4ac99b0422d91470c) | jay: use 16-bit local IDs | Vulkan 1.4.370 |
-| [v27.0.0-20261209](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261209) | 2026-12-09 | [`65315b5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/65315b54f0d58875e756846ba6a3fca8816b77b0) | gallivm: sign-extend 1-bit mesh outputs before storing | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
