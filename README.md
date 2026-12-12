@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`9f7b860`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/9f7b860dd1fead6caa17f7e8c0b5726c0325f735) |
+| **Commit** | [`83befa8`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83befa83fda161160332e4ecfd94a19d93f17784) |
 | **Commit date** | 2026-12-11 |
-| **Commit title** | brw/dce: Use BITSET_*_COUNT helpers for live variable ranges |
-| **Build date** | 20261211 |
+| **Commit title** | anv: Add dri option to scale copy offsets for uncompressed to BC copies |
+| **Build date** | 20261212 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261211](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261211) |
+| **Release** | [v27.0.0-20261212](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261212](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212) | 2026-12-12 | [`83befa8`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83befa83fda161160332e4ecfd94a19d93f17784) | anv: Add dri option to scale copy offsets for uncompressed to BC copies | Vulkan 1.4.370 |
 | [v27.0.0-20261211](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261211) | 2026-12-11 | [`9f7b860`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/9f7b860dd1fead6caa17f7e8c0b5726c0325f735) | brw/dce: Use BITSET_*_COUNT helpers for live variable ranges | Vulkan 1.4.370 |
-| [v27.0.0-20261210](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261210) | 2026-12-10 | [`5a5eaab`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5a5eaab97675b5e0021d17e27688a64235c6febb) | v3dv: fix fd handling when ending a performance query | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
