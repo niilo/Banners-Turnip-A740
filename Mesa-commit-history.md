@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261213-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261213-r2) | 2026-12-13 | [`dbfb907`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/dbfb907dbf0dcc32f49434c7d4d1ba81876ad280) | torx: Lower UNSQUEEZE to PIPE_ML_OPERATION_TYPE_RESHAPE | Vulkan 1.4.370 |
 | [v27.0.0-20261213](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261213) | 2026-12-13 | [`cad5ef5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/cad5ef5553b83009f6e5c805011b653bd72a46db) | st/mesa: don't pass too many levels to can_create_resource | Vulkan 1.4.370 |
 | [v27.0.0-20261212-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212-r2) | 2026-12-12 | [`34f66dd`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/34f66dd5a0da928427228f93a0c83e8d87718b98) | mesa/bufferobj: fix typos | Vulkan 1.4.370 |
 | [v27.0.0-20261212](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212) | 2026-12-11 | [`83befa8`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83befa83fda161160332e4ecfd94a19d93f17784) | anv: Add dri option to scale copy offsets for uncompressed to BC copies | Vulkan 1.4.370 |
