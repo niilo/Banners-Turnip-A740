@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`34f66dd`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/34f66dd5a0da928427228f93a0c83e8d87718b98) |
-| **Commit date** | 2026-12-12 |
-| **Commit title** | mesa/bufferobj: fix typos |
-| **Build date** | 20261212 |
+| **Commit** | [`cad5ef5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/cad5ef5553b83009f6e5c805011b653bd72a46db) |
+| **Commit date** | 2026-12-13 |
+| **Commit title** | st/mesa: don't pass too many levels to can_create_resource |
+| **Build date** | 20261213 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261212-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212-r2) |
+| **Release** | [v27.0.0-20261213](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261213) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261213](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261213) | 2026-12-13 | [`cad5ef5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/cad5ef5553b83009f6e5c805011b653bd72a46db) | st/mesa: don't pass too many levels to can_create_resource | Vulkan 1.4.370 |
 | [v27.0.0-20261212-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212-r2) | 2026-12-12 | [`34f66dd`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/34f66dd5a0da928427228f93a0c83e8d87718b98) | mesa/bufferobj: fix typos | Vulkan 1.4.370 |
-| [v27.0.0-20261212](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261212) | 2026-12-12 | [`83befa8`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83befa83fda161160332e4ecfd94a19d93f17784) | anv: Add dri option to scale copy offsets for uncompressed to BC copies | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
