@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`5bc52aa`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5bc52aae23a2fefc59e2b824d0b1335ba558ad98) |
-| **Commit date** | 2026-12-14 |
-| **Commit title** | radv: free empty GPU hang report chunks |
-| **Build date** | 20261214 |
+| **Commit** | [`3ce7068`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3ce7068f30f24cf3989fcd353d4b8dd5ebc1a369) |
+| **Commit date** | 2026-12-15 |
+| **Commit title** | etnaviv: Support ARB_texture_gather |
+| **Build date** | 20261215 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261214](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261214) |
+| **Release** | [v27.0.0-20261215](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261215) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261215](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261215) | 2026-12-15 | [`3ce7068`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3ce7068f30f24cf3989fcd353d4b8dd5ebc1a369) | etnaviv: Support ARB_texture_gather | Vulkan 1.4.370 |
 | [v27.0.0-20261214](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261214) | 2026-12-14 | [`5bc52aa`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5bc52aae23a2fefc59e2b824d0b1335ba558ad98) | radv: free empty GPU hang report chunks | Vulkan 1.4.370 |
-| [v27.0.0-20261213-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261213-r2) | 2026-12-13 | [`dbfb907`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/dbfb907dbf0dcc32f49434c7d4d1ba81876ad280) | torx: Lower UNSQUEEZE to PIPE_ML_OPERATION_TYPE_RESHAPE | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
