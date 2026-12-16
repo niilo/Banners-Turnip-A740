@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`31e8959`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/31e895927fa15169ba1cb278007adf3cfc040fa5) |
+| **Commit** | [`6091087`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/609108704756d2bbfc16ee86959856b74cadabe6) |
 | **Commit date** | 2026-12-16 |
-| **Commit title** | wsi/win32: fix RGBA swapchains |
+| **Commit title** | asahi: Support combined depth+stencil for GL_EXT_memory_object. |
 | **Build date** | 20261216 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261216](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261216) |
+| **Release** | [v27.0.0-20261216-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261216-r2) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,8 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261216-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261216-r2) | 2026-12-16 | [`6091087`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/609108704756d2bbfc16ee86959856b74cadabe6) | asahi: Support combined depth+stencil for GL_EXT_memory_object. | Vulkan 1.4.370 |
 | [v27.0.0-20261216](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261216) | 2026-12-16 | [`31e8959`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/31e895927fa15169ba1cb278007adf3cfc040fa5) | wsi/win32: fix RGBA swapchains | Vulkan 1.4.370 |
-| [v27.0.0-20261215](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261215) | 2026-12-15 | [`3ce7068`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3ce7068f30f24cf3989fcd353d4b8dd5ebc1a369) | etnaviv: Support ARB_texture_gather | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
