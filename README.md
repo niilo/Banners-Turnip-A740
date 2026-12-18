@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`15d5244`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/15d52443446d322a8cf603311e73682b82923e3e) |
+| **Commit** | [`d23d8d2`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d23d8d26455d24249fd5bfd9aa0b78044c6c388c) |
 | **Commit date** | 2026-12-17 |
-| **Commit title** | nir/opt_algebraic: Drop additions of the bit size from shifts. |
-| **Build date** | 20261217 |
+| **Commit title** | ci: Add ML tests for Teflon on Amlogic A311D |
+| **Build date** | 20261218 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261217-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261217-r4) |
+| **Release** | [v27.0.0-20261218](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261218) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,11 +129,11 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261218](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261218) | 2026-12-18 | [`d23d8d2`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d23d8d26455d24249fd5bfd9aa0b78044c6c388c) | ci: Add ML tests for Teflon on Amlogic A311D | Vulkan 1.4.370 |
 | [v27.0.0-20261217-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261217-r4) | 2026-12-17 | [`15d5244`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/15d52443446d322a8cf603311e73682b82923e3e) | nir/opt_algebraic: Drop additions of the bit size from shifts. | Vulkan 1.4.370 |
 | [v27.0.0-20261217-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261217-r3) | 2026-12-17 | [`4fee582`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/4fee582ed15a46556d4fbe46b82e0df6b75843bd) | vulkan/frame_pacer: use the time any queue is busy as the frame time | Vulkan 1.4.370 |
 | [v27.0.0-20261217-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261217-r2) | 2026-12-17 | [`d85d634`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d85d63492d7d65421efb545c86cbb40831100686) | ac/virtio: return an error instead of truncating the BO list | Vulkan 1.4.370 |
 | [v27.0.0-20261217](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261217) | 2026-12-17 | [`5cc1558`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5cc155866d44287fcbdc43ba73a8ee4caf8bd30b) | earthqaic: Assert shader stage and index | Vulkan 1.4.370 |
-| [v27.0.0-20261216-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261216-r3) | 2026-12-16 | [`d3833b6`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d3833b65ac4afaaa97aa26cd38b9c3a40a1c910a) | gamma/radv: Fix parsing ray history | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
