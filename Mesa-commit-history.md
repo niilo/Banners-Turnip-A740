@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261219-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r4) | 2026-12-19 | [`2cb8e8d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/2cb8e8d37358242a068e7449ced9058890141538) | anv/bvh/encode: For skewed tree, calculate valid children | Vulkan 1.4.370 |
 | [v27.0.0-20261219-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r3) | 2026-12-19 | [`c3d4571`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c3d4571baa171bbab761008e3561b4fb02241ac9) | nir: remove fdph as a core opcode | Vulkan 1.4.370 |
 | [v27.0.0-20261219-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r2) | 2026-12-19 | [`286939e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/286939ec6c4f91e58e412df21f233f079142d02e) | zink: Keep the Vulkan loader rpath when installing libgallium | Vulkan 1.4.370 |
 | [v27.0.0-20261219](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219) | 2026-12-19 | [`d2f5f1e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d2f5f1ee1ecbc67a38ae11231d993c22c271adf3) | panfrost: lower coarse derivatives in NIR | Vulkan 1.4.370 |
