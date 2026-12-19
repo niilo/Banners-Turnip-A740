@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261219](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219) | 2026-12-19 | [`d2f5f1e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d2f5f1ee1ecbc67a38ae11231d993c22c271adf3) | panfrost: lower coarse derivatives in NIR | Vulkan 1.4.370 |
 | [v27.0.0-20261218-r5](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261218-r5) | 2026-12-18 | [`7ca2d98`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7ca2d98f95fdc68c67a5c70204a0192a8f8da3cd) | jay: run nir_opt_reassociate | Vulkan 1.4.370 |
 | [v27.0.0-20261218-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261218-r4) | 2026-12-18 | [`34ca3df`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/34ca3df8d28032be40f5f6ff37053dc8e1cb340f) | virgl: properly initialize glsl types | Vulkan 1.4.370 |
 | [v27.0.0-20261218-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261218-r3) | 2026-12-18 | [`b5fa528`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b5fa528e7454ef627760bf24ade1743848e88271) | etnaviv/layout: Add BGRA vertex fetch for B8G8R8A8_UNORM | Vulkan 1.4.370 |
