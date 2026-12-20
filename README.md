@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`2cb8e8d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/2cb8e8d37358242a068e7449ced9058890141538) |
-| **Commit date** | 2026-12-19 |
-| **Commit title** | anv/bvh/encode: For skewed tree, calculate valid children |
-| **Build date** | 20261219 |
+| **Commit** | [`3330365`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3330365c239819d7be054920f5d0485bed909b89) |
+| **Commit date** | 2026-12-20 |
+| **Commit title** | nvk/ci: introduce a cut-down ad107-vkcts job |
+| **Build date** | 20261220 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261219-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r4) |
+| **Release** | [v27.0.0-20261220](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261220) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,11 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261220](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261220) | 2026-12-20 | [`3330365`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3330365c239819d7be054920f5d0485bed909b89) | nvk/ci: introduce a cut-down ad107-vkcts job | Vulkan 1.4.370 |
 | [v27.0.0-20261219-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r4) | 2026-12-19 | [`2cb8e8d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/2cb8e8d37358242a068e7449ced9058890141538) | anv/bvh/encode: For skewed tree, calculate valid children | Vulkan 1.4.370 |
-| [v27.0.0-20261219-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r3) | 2026-12-19 | [`c3d4571`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c3d4571baa171bbab761008e3561b4fb02241ac9) | nir: remove fdph as a core opcode | Vulkan 1.4.370 |
-| [v27.0.0-20261219-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219-r2) | 2026-12-19 | [`286939e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/286939ec6c4f91e58e412df21f233f079142d02e) | zink: Keep the Vulkan loader rpath when installing libgallium | Vulkan 1.4.370 |
-| [v27.0.0-20261219](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261219) | 2026-12-19 | [`d2f5f1e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d2f5f1ee1ecbc67a38ae11231d993c22c271adf3) | panfrost: lower coarse derivatives in NIR | Vulkan 1.4.370 |
-| [v27.0.0-20261218-r5](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261218-r5) | 2026-12-18 | [`7ca2d98`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7ca2d98f95fdc68c67a5c70204a0192a8f8da3cd) | jay: run nir_opt_reassociate | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
