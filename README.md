@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`8b05313`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/8b05313634e050d34029349d9ca14b6e844db47f) |
-| **Commit date** | 2026-12-21 |
-| **Commit title** | anv/bvh/update: Write invalid marker for invalid children |
-| **Build date** | 20261221 |
+| **Commit** | [`6be795d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6be795dce2b70b8ddaf82e656932b622b81d9ca7) |
+| **Commit date** | 2026-12-22 |
+| **Commit title** | relnotes: Add shasums for 26.3.3 |
+| **Build date** | 20261222 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261221-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261221-r4) |
+| **Release** | [v27.0.0-20261222](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261222) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,10 +129,10 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261222](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261222) | 2026-12-22 | [`6be795d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6be795dce2b70b8ddaf82e656932b622b81d9ca7) | relnotes: Add shasums for 26.3.3 | Vulkan 1.4.370 |
 | [v27.0.0-20261221-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261221-r4) | 2026-12-21 | [`8b05313`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/8b05313634e050d34029349d9ca14b6e844db47f) | anv/bvh/update: Write invalid marker for invalid children | Vulkan 1.4.370 |
 | [v27.0.0-20261221-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261221-r3) | 2026-12-21 | [`47d05f5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/47d05f5536bacf1807a4a8378e2d43b91688d708) | nir/opt_algebraic: simplify iadd3 fusion | Vulkan 1.4.370 |
 | [v27.0.0-20261221-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261221-r2) | 2026-12-21 | [`a944162`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/a9441627c9a2e98470315328e392680e56043a9a) | rusticl: advertize support for SPV_INTEL_fp_fast_math_mode | Vulkan 1.4.370 |
-| [v27.0.0-20261221](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261221) | 2026-12-21 | [`116fd76`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/116fd763a9c37eb13ad8988f5b90e6fd9a0f28bf) | pvr, pco: gate 2D view of 3D tex op behind sampler2DViewOf3D | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
