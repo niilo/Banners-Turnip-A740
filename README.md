@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`7f2a03c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7f2a03c1b5e7a8bc1105d189f12743e265f60ac1) |
+| **Commit** | [`0db4b3b`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/0db4b3b3d66574bfe6e977f440b9d7c4c84e541e) |
 | **Commit date** | 2026-12-22 |
-| **Commit title** | tu: Preserve VS state invalidation when uploading indirect driver_params UBO |
-| **Build date** | 20261222 |
+| **Commit title** | etnaviv: Flush the TS cache in the texture barrier |
+| **Build date** | 20261223 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261222-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261222-r3) |
+| **Release** | [v27.0.0-20261223](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,10 +129,10 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261223](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223) | 2026-12-23 | [`0db4b3b`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/0db4b3b3d66574bfe6e977f440b9d7c4c84e541e) | etnaviv: Flush the TS cache in the texture barrier | Vulkan 1.4.370 |
 | [v27.0.0-20261222-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261222-r3) | 2026-12-22 | [`7f2a03c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/7f2a03c1b5e7a8bc1105d189f12743e265f60ac1) | tu: Preserve VS state invalidation when uploading indirect driver_params UBO | Vulkan 1.4.370 |
 | [v27.0.0-20261222-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261222-r2) | 2026-12-22 | [`9a1ef2c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/9a1ef2ce4c320a19cf8508de222d241c806d2f71) | radv/amdgpu: drop the unused per-context user fence | Vulkan 1.4.370 |
 | [v27.0.0-20261222](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261222) | 2026-12-22 | [`6be795d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/6be795dce2b70b8ddaf82e656932b622b81d9ca7) | relnotes: Add shasums for 26.3.3 | Vulkan 1.4.370 |
-| [v27.0.0-20261221-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261221-r4) | 2026-12-21 | [`8b05313`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/8b05313634e050d34029349d9ca14b6e844db47f) | anv/bvh/update: Write invalid marker for invalid children | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
