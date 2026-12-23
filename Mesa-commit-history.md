@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261223-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223-r4) | 2026-12-23 | [`8b39406`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/8b3940659b8a4c17dc5e585d3d072896f29053f0) | rust/nir: Add nir_def::only_used_by_instr(..) | Vulkan 1.4.370 |
 | [v27.0.0-20261223-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223-r3) | 2026-12-23 | [`29e53ee`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/29e53eee1b206b16b9edf5df9f124bee6e152f97) | nvk: Invalidate instruction cache in case the shader heap is dirty | Vulkan 1.4.370 |
 | [v27.0.0-20261223-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223-r2) | 2026-12-23 | [`874418e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/874418e5f76675444b6d3c9ef3fce68019c8a9fb) | Revert "ci: unscheduled Vmware farm disable" | Vulkan 1.4.370 |
 | [v27.0.0-20261223](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223) | 2026-12-22 | [`0db4b3b`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/0db4b3b3d66574bfe6e977f440b9d7c4c84e541e) | etnaviv: Flush the TS cache in the texture barrier | Vulkan 1.4.370 |
