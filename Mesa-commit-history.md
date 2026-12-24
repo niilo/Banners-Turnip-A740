@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261224-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r3) | 2026-12-24 | [`3782594`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/378259423449d7b45f335ae4c6b4b7d10ba61549) | v3d: enable sample rate shading on V3D 7.1.10 | Vulkan 1.4.370 |
 | [v27.0.0-20261224-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r2) | 2026-12-24 | [`bac9247`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/bac924725e3748bd6a2ccdcbc7234f2df29717fa) | radv: invalidate L2 after writing the GFX12 streamout counters | Vulkan 1.4.370 |
 | [v27.0.0-20261224](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224) | 2026-12-23 | [`e458534`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e45853481c82da41afa81bc69d3c4e22e53b3937) | glx/apple: Lock CGL calls that attach or release drawables | Vulkan 1.4.370 |
 | [v27.0.0-20261223-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261223-r4) | 2026-12-23 | [`8b39406`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/8b3940659b8a4c17dc5e585d3d072896f29053f0) | rust/nir: Add nir_def::only_used_by_instr(..) | Vulkan 1.4.370 |
