@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`e99b71e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e99b71e85bcc7d11cc5c3241160febd35662f983) |
+| **Commit** | [`14add24`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14add24d6bee5c73feec77925fec4059091baf05) |
 | **Commit date** | 2026-12-24 |
-| **Commit title** | anv: Disable overdispatch by default for systolic compute shaders |
-| **Build date** | 20261224 |
+| **Commit title** | glx/apple: Hide a window surface when its last context releases it |
+| **Build date** | 20261225 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261224-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r4) |
+| **Release** | [v27.0.0-20261225](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261225) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,10 +129,10 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261225](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261225) | 2026-12-25 | [`14add24`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14add24d6bee5c73feec77925fec4059091baf05) | glx/apple: Hide a window surface when its last context releases it | Vulkan 1.4.370 |
 | [v27.0.0-20261224-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r4) | 2026-12-24 | [`e99b71e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e99b71e85bcc7d11cc5c3241160febd35662f983) | anv: Disable overdispatch by default for systolic compute shaders | Vulkan 1.4.370 |
 | [v27.0.0-20261224-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r3) | 2026-12-24 | [`3782594`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/378259423449d7b45f335ae4c6b4b7d10ba61549) | v3d: enable sample rate shading on V3D 7.1.10 | Vulkan 1.4.370 |
 | [v27.0.0-20261224-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r2) | 2026-12-24 | [`bac9247`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/bac924725e3748bd6a2ccdcbc7234f2df29717fa) | radv: invalidate L2 after writing the GFX12 streamout counters | Vulkan 1.4.370 |
-| [v27.0.0-20261224](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224) | 2026-12-24 | [`e458534`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e45853481c82da41afa81bc69d3c4e22e53b3937) | glx/apple: Lock CGL calls that attach or release drawables | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
