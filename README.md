@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`31ffcd5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/31ffcd5c6056fe6c07d7fca86ecef1ba7fc49183) |
-| **Commit date** | 2026-12-25 |
-| **Commit title** | mr-label-maker: Delete gfxstream |
-| **Build date** | 20261225 |
+| **Commit** | [`83f308a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83f308a58e9c16c5730690944be77f639149bb1d) |
+| **Commit date** | 2026-12-26 |
+| **Commit title** | anv: Re-enable page faults by default |
+| **Build date** | 20261226 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261225-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261225-r3) |
+| **Release** | [v27.0.0-20261226](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261226) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,10 +129,8 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261226](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261226) | 2026-12-26 | [`83f308a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83f308a58e9c16c5730690944be77f639149bb1d) | anv: Re-enable page faults by default | Vulkan 1.4.370 |
 | [v27.0.0-20261225-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261225-r3) | 2026-12-25 | [`31ffcd5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/31ffcd5c6056fe6c07d7fca86ecef1ba7fc49183) | mr-label-maker: Delete gfxstream | Vulkan 1.4.370 |
-| [v27.0.0-20261225-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261225-r2) | 2026-12-25 | [`80b500c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/80b500ce96678ba025c26a8e80e5eef0956897f2) | util/ra: fail catastrophically if adjacency array gets too big | Vulkan 1.4.370 |
-| [v27.0.0-20261225](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261225) | 2026-12-25 | [`14add24`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/14add24d6bee5c73feec77925fec4059091baf05) | glx/apple: Hide a window surface when its last context releases it | Vulkan 1.4.370 |
-| [v27.0.0-20261224-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261224-r4) | 2026-12-24 | [`e99b71e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/e99b71e85bcc7d11cc5c3241160febd35662f983) | anv: Disable overdispatch by default for systolic compute shaders | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
