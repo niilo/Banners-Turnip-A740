@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`b523374`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b5233740dc5665fc725a2839f89a6ff3cae930b2) |
-| **Commit date** | 2026-12-26 |
-| **Commit title** | apple: Split the Apple platform code by dependency |
-| **Build date** | 20261226 |
+| **Commit** | [`c2d46a5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c2d46a57663d350251897cd992104dee64c81ff7) |
+| **Commit date** | 2026-12-27 |
+| **Commit title** | anv: Only update LogicOpFunction when logic ops are enabled |
+| **Build date** | 20261227 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261226-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261226-r3) |
+| **Release** | [v27.0.0-20261227](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261227) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,6 +129,7 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261227](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261227) | 2026-12-27 | [`c2d46a5`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c2d46a57663d350251897cd992104dee64c81ff7) | anv: Only update LogicOpFunction when logic ops are enabled | Vulkan 1.4.370 |
 | [v27.0.0-20261226-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261226-r3) | 2026-12-26 | [`b523374`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b5233740dc5665fc725a2839f89a6ff3cae930b2) | apple: Split the Apple platform code by dependency | Vulkan 1.4.370 |
 | [v27.0.0-20261226-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261226-r2) | 2026-12-26 | [`f15d53e`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/f15d53e9b3696c215b17a6dc78cebc0347a0fafe) | glx/apple: Release replaced CFTypeRef layers explicitly after unlock | Vulkan 1.4.370 |
 | [v27.0.0-20261226](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261226) | 2026-12-26 | [`83f308a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/83f308a58e9c16c5730690944be77f639149bb1d) | anv: Re-enable page faults by default | Vulkan 1.4.370 |
