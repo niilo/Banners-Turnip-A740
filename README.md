@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`58f61af`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/58f61af3aa76b17914e04f0d82bd8a8a3eba407a) |
+| **Commit** | [`44a9ebb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44a9ebbe9aaeace0453740a28a2db275d8d0604d) |
 | **Commit date** | 2026-12-28 |
-| **Commit title** | anv/bvh/encode: Drop skewed tree collapse |
-| **Build date** | 20261228 |
+| **Commit title** | freedreno/registers: Add MEMSIZEPERITEM max size comment |
+| **Build date** | 20261229 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261228-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261228-r3) |
+| **Release** | [v27.0.0-20261229](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261229) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,9 +129,9 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261229](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261229) | 2026-12-29 | [`44a9ebb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44a9ebbe9aaeace0453740a28a2db275d8d0604d) | freedreno/registers: Add MEMSIZEPERITEM max size comment | Vulkan 1.4.370 |
 | [v27.0.0-20261228-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261228-r3) | 2026-12-28 | [`58f61af`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/58f61af3aa76b17914e04f0d82bd8a8a3eba407a) | anv/bvh/encode: Drop skewed tree collapse | Vulkan 1.4.370 |
 | [v27.0.0-20261228-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261228-r2) | 2026-12-28 | [`c2ebefc`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c2ebefca4442424139ee59c81d806b2be3d48db9) | zink: Fall back to absolute path for Vulkan loader on macOS | Vulkan 1.4.370 |
-| [v27.0.0-20261228](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261228) | 2026-12-28 | [`dd5574c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/dd5574cdd7788214e386b100aff669afe0bd6594) | anv: Advertise VK_EXT_cooperative_matrix_maintenance1 | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
