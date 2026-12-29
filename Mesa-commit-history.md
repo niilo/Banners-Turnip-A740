@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261229-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261229-r2) | 2026-12-29 | [`5792e4a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5792e4a2be079270e4245f1f3f2a53e65dc6a8a3) | iris: don't read pipe_surface templates as iris_surface in clears | Vulkan 1.4.370 |
 | [v27.0.0-20261229](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261229) | 2026-12-28 | [`44a9ebb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44a9ebbe9aaeace0453740a28a2db275d8d0604d) | freedreno/registers: Add MEMSIZEPERITEM max size comment | Vulkan 1.4.370 |
 | [v27.0.0-20261228-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261228-r3) | 2026-12-28 | [`58f61af`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/58f61af3aa76b17914e04f0d82bd8a8a3eba407a) | anv/bvh/encode: Drop skewed tree collapse | Vulkan 1.4.370 |
 | [v27.0.0-20261228-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261228-r2) | 2026-12-27 | [`c2ebefc`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c2ebefca4442424139ee59c81d806b2be3d48db9) | zink: Fall back to absolute path for Vulkan loader on macOS | Vulkan 1.4.370 |
