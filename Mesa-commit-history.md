@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261230-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261230-r2) | 2026-12-30 | [`97657bd`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/97657bd7605d1a9691a00ec6b90b309a4bfcd434) | aco: fix MRTZ alpha channel for 32_AR on GFX10+ | Vulkan 1.4.370 |
 | [v27.0.0-20261230](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261230) | 2026-12-29 | [`3fd4d5d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/3fd4d5d5afb34225519800c228ab459b39d06d32) | radv: queue the waits before applying sparse binds | Vulkan 1.4.370 |
 | [v27.0.0-20261229-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261229-r3) | 2026-12-29 | [`ce9a1c2`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/ce9a1c22ea0787d6c881ff333dd6a40067eaa0c8) | intel/compiler: BFN and ADD3 are Gfx12.5+ | Vulkan 1.4.370 |
 | [v27.0.0-20261229-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261229-r2) | 2026-12-29 | [`5792e4a`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/5792e4a2be079270e4245f1f3f2a53e65dc6a8a3) | iris: don't read pipe_surface templates as iris_surface in clears | Vulkan 1.4.370 |
