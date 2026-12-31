@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20261231-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231-r2) | 2026-12-31 | [`44945d7`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44945d704522ab12da29e6ab039c437337e2ee10) | aco: allow MI100 | Vulkan 1.4.370 |
 | [v27.0.0-20261231](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231) | 2026-12-31 | [`d751a95`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d751a95b063139bb2fa7cce282eeaaeccee38869) | glx: Initialize the drawable origin when drisw XGetGeometry() fails | Vulkan 1.4.370 |
 | [v27.0.0-20261230-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261230-r4) | 2026-12-30 | [`b3653a3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b3653a3d066cef08bcb76fcc885fa2be0efe7934) | nir: Add fnormalize2_etna to fnormalize4_etna | Vulkan 1.4.370 |
 | [v27.0.0-20261230-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261230-r3) | 2026-12-30 | [`466b755`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/466b755bf3dfa5470c7de5b6abd4579567d7ff31) | freedreno: Reject texture allocations >4GB | Vulkan 1.4.370 |
