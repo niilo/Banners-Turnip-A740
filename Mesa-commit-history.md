@@ -5,6 +5,7 @@ A complete log of every Banners-Turnip release — newest first. Each entry link
 <!-- BUILDS_TABLE_START -->
 | Tag | Date | Mesa Commit | Commit Title | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20270101](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101) | 2026-12-31 | [`c6a080d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6) | jay: Fix jay_is_null() for collect defs | Vulkan 1.4.370 |
 | [v27.0.0-20261231-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231-r3) | 2026-12-31 | [`388fffb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/388fffb96de1abc452a656fc4dea4d5733f412ff) | anv: Advertise VK_KHR_shader_abort | Vulkan 1.4.370 |
 | [v27.0.0-20261231-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231-r2) | 2026-12-31 | [`44945d7`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44945d704522ab12da29e6ab039c437337e2ee10) | aco: allow MI100 | Vulkan 1.4.370 |
 | [v27.0.0-20261231](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231) | 2026-12-31 | [`d751a95`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d751a95b063139bb2fa7cce282eeaaeccee38869) | glx: Initialize the drawable origin when drisw XGetGeometry() fails | Vulkan 1.4.370 |

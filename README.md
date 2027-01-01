@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`388fffb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/388fffb96de1abc452a656fc4dea4d5733f412ff) |
+| **Commit** | [`c6a080d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6) |
 | **Commit date** | 2026-12-31 |
-| **Commit title** | anv: Advertise VK_KHR_shader_abort |
-| **Build date** | 20261231 |
+| **Commit title** | jay: Fix jay_is_null() for collect defs |
+| **Build date** | 20270101 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20261231-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231-r3) |
+| **Release** | [v27.0.0-20270101](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,10 +129,10 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20270101](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101) | 2027-01-01 | [`c6a080d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6) | jay: Fix jay_is_null() for collect defs | Vulkan 1.4.370 |
 | [v27.0.0-20261231-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231-r3) | 2026-12-31 | [`388fffb`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/388fffb96de1abc452a656fc4dea4d5733f412ff) | anv: Advertise VK_KHR_shader_abort | Vulkan 1.4.370 |
 | [v27.0.0-20261231-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231-r2) | 2026-12-31 | [`44945d7`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/44945d704522ab12da29e6ab039c437337e2ee10) | aco: allow MI100 | Vulkan 1.4.370 |
 | [v27.0.0-20261231](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261231) | 2026-12-31 | [`d751a95`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d751a95b063139bb2fa7cce282eeaaeccee38869) | glx: Initialize the drawable origin when drisw XGetGeometry() fails | Vulkan 1.4.370 |
-| [v27.0.0-20261230-r4](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20261230-r4) | 2026-12-30 | [`b3653a3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/b3653a3d066cef08bcb76fcc885fa2be0efe7934) | nir: Add fnormalize2_etna to fnormalize4_etna | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
