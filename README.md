@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`156afc3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/156afc3340ca7faa0095f5b5394da19e277cf9aa) |
-| **Commit date** | 2027-01-01 |
-| **Commit title** | rusticl: clamp printf buffer length |
-| **Build date** | 20270101 |
+| **Commit** | [`161cb54`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/161cb546571eacc6bc84fa96935967af7cac213c) |
+| **Commit date** | 2027-01-02 |
+| **Commit title** | zink: free the fence struct on the failure path |
+| **Build date** | 20270102 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20270101-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101-r3) |
+| **Release** | [v27.0.0-20270102](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,9 +129,9 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20270102](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102) | 2027-01-02 | [`161cb54`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/161cb546571eacc6bc84fa96935967af7cac213c) | zink: free the fence struct on the failure path | Vulkan 1.4.370 |
 | [v27.0.0-20270101-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101-r3) | 2027-01-01 | [`156afc3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/156afc3340ca7faa0095f5b5394da19e277cf9aa) | rusticl: clamp printf buffer length | Vulkan 1.4.370 |
 | [v27.0.0-20270101-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101-r2) | 2027-01-01 | [`d302416`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/d30241669c54e56c78c8981bd147c438da8938f0) | nir/opt_algebraic: create shfr with ishr+bitfield_select | Vulkan 1.4.370 |
-| [v27.0.0-20270101](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101) | 2027-01-01 | [`c6a080d`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/c6a080ddd9ec2ab096cc7ead97fe4dca7eb892e6) | jay: Fix jay_is_null() for collect defs | Vulkan 1.4.370 |
 <!-- RECENT_BUILDS_END -->
 
 ---
