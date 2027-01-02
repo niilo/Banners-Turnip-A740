@@ -114,12 +114,12 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 | :--- | :--- |
 | **Mesa version** | 27.0.0 |
 | **Vulkan version** | Vulkan 1.4.370 |
-| **Commit** | [`0a72b89`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/0a72b89a4fdcd5b4f70ecc698ba5651e66745d6a) |
+| **Commit** | [`385e54c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/385e54c566bd71b56486d7bc9288c4cf964e4536) |
 | **Commit date** | 2027-01-02 |
-| **Commit title** | util/u_cpu_detect: store L3_affinity_masks in static .bss storage |
+| **Commit title** | rusticl/memory: reject unsupported fine-grain and atomic SVM allocations |
 | **Build date** | 20270102 |
 | **Downloads** | X11 / AdrenoTools: 2 ZIPs · Bannerlator Wayland: 0 ZIPs · Linux runtime: 0 ZIPs |
-| **Release** | [v27.0.0-20270102-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102-r2) |
+| **Release** | [v27.0.0-20270102-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102-r3) |
 <!-- LATEST_BUILD_END -->
 
 ---
@@ -129,6 +129,7 @@ Tips: `TU_DEBUG=sysmem` if an A830 looks glitchy; `TU_DEBUG=deck_emu` if a game 
 <!-- RECENT_BUILDS_START -->
 | Tag | Date | Commit | Description | Vulkan |
 | :--- | :--- | :--- | :--- | :--- |
+| [v27.0.0-20270102-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102-r3) | 2027-01-02 | [`385e54c`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/385e54c566bd71b56486d7bc9288c4cf964e4536) | rusticl/memory: reject unsupported fine-grain and atomic SVM allocations | Vulkan 1.4.370 |
 | [v27.0.0-20270102-r2](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102-r2) | 2027-01-02 | [`0a72b89`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/0a72b89a4fdcd5b4f70ecc698ba5651e66745d6a) | util/u_cpu_detect: store L3_affinity_masks in static .bss storage | Vulkan 1.4.370 |
 | [v27.0.0-20270102](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270102) | 2027-01-02 | [`161cb54`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/161cb546571eacc6bc84fa96935967af7cac213c) | zink: free the fence struct on the failure path | Vulkan 1.4.370 |
 | [v27.0.0-20270101-r3](https://github.com/niilo/Banners-Turnip-A740/releases/tag/v27.0.0-20270101-r3) | 2027-01-01 | [`156afc3`](https://gitlab.freedesktop.org/mesa/mesa/-/commit/156afc3340ca7faa0095f5b5394da19e277cf9aa) | rusticl: clamp printf buffer length | Vulkan 1.4.370 |
